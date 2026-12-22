@@ -39,7 +39,7 @@ const Navbar = () => {
                     setsearchedUsers(data.message)
                 }
                 fetchingAPI();
-            }, 2000)
+            }, 1000)
         }
     }
     const handleUserSearch = (username: string) => {
